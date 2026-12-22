@@ -31,6 +31,6 @@ Part of the [Digital Factory](https://github.com/ram133/digital_factory) ecosyst
 - Live build / customization → [services](https://github.com/ram133/services) ($1/min)
 - Full system → [Digital Factory](https://github.com/ram133/digital_factory)
 
-Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com · [ray.services](https://www.ray.services)
+Contact: Signal +1 (671) 685-9138 · crh2509@icloud.com · [ray.services](https://www.ray.services)
 
 **Built in public with Grok. Free resources only.**
